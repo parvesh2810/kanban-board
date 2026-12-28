@@ -1,0 +1,7 @@
+:host {
+  --surface: var(--white, #fff);
+  --subtle: var(--light, #f1f2f5);
+  --ink: var(--body-color, #272833);
+  --accent: var(--primary, #0b5fff);
+  --line: var(--gray-300, #cdced9);
+}

@@ -1,0 +1,19 @@
+{
+  "com.liferay.client.extension.type.configuration.CETConfiguration~hello-cx": {
+    "baseURL": "${portalURL}/o/hello-cx",
+    "dxp.lxc.liferay.com.virtualInstanceId": "default",
+    "name": "Hello Client Extension",
+    "projectId": "hellocx",
+    "projectName": "hello-cx",
+    "type": "customElement",
+    "typeSettings": [
+      "friendlyURLMapping=hello-cx",
+      "htmlElementName=hello-cx",
+      "instanceable=false",
+      "portletCategoryName=category.client-extensions",
+      "urls=assets/index.js",
+      "useESM=true"
+    ],
+    "webContextPath": "/hello-cx"
+  }
+}

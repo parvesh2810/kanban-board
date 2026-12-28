@@ -1,0 +1,11 @@
+hello-cx:
+  cssURLs: []
+  friendlyURLMapping: hello-cx
+  htmlElementName: hello-cx
+  instanceable: false
+  name: Hello Client Extension
+  portletCategoryName: category.client-extensions
+  type: customElement
+  urls:
+    - assets/index.js
+  useESM: true
