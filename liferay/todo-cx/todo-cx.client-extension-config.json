@@ -1,0 +1,19 @@
+{
+  "com.liferay.client.extension.type.configuration.CETConfiguration~todo-cx": {
+    "baseURL": "${portalURL}/o/todo-cx",
+    "dxp.lxc.liferay.com.virtualInstanceId": "default",
+    "name": "To-do",
+    "projectId": "todocx",
+    "projectName": "todo-cx",
+    "type": "customElement",
+    "typeSettings": [
+      "friendlyURLMapping=todo-cx",
+      "htmlElementName=todo-cx",
+      "instanceable=false",
+      "portletCategoryName=category.client-extensions",
+      "urls=assets/index.js",
+      "useESM=true"
+    ],
+    "webContextPath": "/todo-cx"
+  }
+}

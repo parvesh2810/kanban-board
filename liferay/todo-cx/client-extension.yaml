@@ -1,0 +1,11 @@
+todo-cx:
+  cssURLs: []
+  friendlyURLMapping: todo-cx
+  htmlElementName: todo-cx
+  instanceable: false
+  name: To-do
+  portletCategoryName: category.client-extensions
+  type: customElement
+  urls:
+    - assets/index.js
+  useESM: true

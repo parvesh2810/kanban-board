@@ -7,7 +7,7 @@ import { defineConfig, globalIgnores } from "eslint/config";
 
 export default defineConfig([
   ...tseslint.configs.recommended,
-  globalIgnores(["dist", "vite-build"]),
+  globalIgnores(["dist", "vite-build/**", "vite-build-todo/**"]),
   {
     files: ["**/*.{js,ts,tsx}"],
     extends: [
@@ -23,7 +23,7 @@ export default defineConfig([
   },
   {
     files: ["src/**/*.{js,ts,tsx}"],
-    ignores: ["src/integrations/liferay/registerBoard.tsx"],
+    ignores: ["src/integrations/liferay/registerWidget.ts"],
     rules: {
       "no-restricted-syntax": [
         "error",

@@ -8,9 +8,14 @@
     "build": "npm run typecheck && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "deploy": "npm run package && docker exec -i -u liferay jovial_shirley sh -ec 'cd /opt/liferay/osgi/client-extensions && temp=$(mktemp) && cat > \"$temp\" && mv \"$temp\" hello-cx.zip' < dist/hello-cx.zip",
-    "package": "npm run build && rm -rf dist && mkdir -p dist && cp -R vite-build dist/static && cp -R liferay/WEB-INF liferay/hello-cx.client-extension-config.json dist/ && (cd dist && zip -qr hello-cx.zip hello-cx.client-extension-config.json WEB-INF static)",
-    "typecheck": "tsc --noEmit"
+    "deploy": "npm run package && sh scripts/deploy-widget.sh hello-cx",
+    "package": "npm run build && sh scripts/package-widget.sh hello-cx vite-build",
+    "typecheck": "tsc --noEmit",
+    "dev:todo": "vite --mode todo --open /todo.html",
+    "build:todo": "npm run typecheck && vite build --mode todo",
+    "package:todo": "npm run build:todo && sh scripts/package-widget.sh todo-cx vite-build-todo",
+    "package:all": "npm run package && npm run package:todo",
+    "deploy:todo": "npm run package:todo && sh scripts/deploy-widget.sh todo-cx"
   },
   "dependencies": {
     "@clayui/button": "^3.167.0",
